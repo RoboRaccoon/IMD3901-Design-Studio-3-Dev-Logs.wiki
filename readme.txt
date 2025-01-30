@@ -1,0 +1,1 @@
+https://github.com/RoboRaccoon/IMD3901-Design-Studio-3-Dev-Logs/wiki/Dev-Log-1
