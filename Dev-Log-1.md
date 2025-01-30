@@ -15,7 +15,6 @@ We still have not come up with an idea for what we want to do.
 2. Here are the notes from that day's session to help us with our project:
 
 Artengine
-
 Art = building tool (broaden ways of seeing alternative worlds as if they where possible other ways of feeling shared reality)
 Art is not end point - portal to new things shared experiences 
 
@@ -47,4 +46,5 @@ Not including our trip to ArtEngine (it was about a 2 hour visit) - we spent a c
 
 ### Here's a picture of the Ottawa Art Gallery (OAG)
 ![image](https://github.com/user-attachments/assets/4484c700-16b1-49ae-b953-a042f5f7de34)
+
 Photo: Simone Dicosta
