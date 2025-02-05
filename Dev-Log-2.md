@@ -23,6 +23,6 @@ The meeting with our team was about 1 hour in length ideating for the project.
 ### Location switch vision!
 Here's an example of what being transported to the new location would be like:
 https://www.youtube.com/watch?v=3D6G6KHx5Cg&t=68s&ab_channel=JoBloMovieClips 
-skip to 1:08
+(skip to 1:08)
 
 The clip is from the movie "Tomorrowland"
