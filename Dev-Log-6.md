@@ -18,4 +18,5 @@ Here's the textures that where made
 
 Here's a demo of the info panels:
 (Developed by Malik)
+
 [![Info Panel Demo Video in CirclesXR](https://img.youtube.com/vi/lm8MsPOj7sQ/0.jpg)](https://youtu.be/lm8MsPOj7sQ)
