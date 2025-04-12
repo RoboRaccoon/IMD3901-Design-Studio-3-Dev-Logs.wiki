@@ -19,4 +19,19 @@ The presentation went smoothly at Art Engine. The networking code for the Blizza
 Play though demo: 
 [Through Kriegoff's Eye's Demo Video](https://youtu.be/SucoYTSrZIE)
 
+The Studio Painting:
+![The Studio](https://github.com/user-attachments/assets/c8ce2a66-55b4-41b0-aa0d-be5e1611a09a)
+![Gif of exploring the studio](https://github.com/user-attachments/assets/59a02e59-d926-4496-adbf-5125a4ccd258)
+
+Raft in Autumn:
+![Raft in Autun](https://github.com/user-attachments/assets/1827b088-9aee-4a97-888a-3b94e52e4566)
+![Building Raft - Made with Clipchamp](https://github.com/user-attachments/assets/d6553571-3c4e-4c39-a089-d59299248f94)
+
+The Blizzard:
+![The Blizzard](https://github.com/user-attachments/assets/7fa0ee15-2b48-43df-b375-47a89f2d799b)
+![Building Sled - Made with Clipchamp](https://github.com/user-attachments/assets/9f2a4bba-9a8f-4639-985a-05b6fb45c14b)
+![Wood Chopping - Made with Clipchamp](https://github.com/user-attachments/assets/d70c5398-6193-42b8-86e9-75796c9147f4)
+
+
+
 
