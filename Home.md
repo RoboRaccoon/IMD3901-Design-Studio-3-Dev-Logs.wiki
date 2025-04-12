@@ -7,3 +7,7 @@
 - [[Dev-Log-3]]
 - [[Dev-Log-4]]
 - [[Dev-Log-5]]
+- [[Dev-Log-6]]
+- [[Dev-Log-7]]
+- [[Dev-Log-8]]
+- [[Dev-Log-9]]
