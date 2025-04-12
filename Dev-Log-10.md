@@ -25,8 +25,8 @@ The Studio Painting:
 
 Raft in Autumn:
 ![Raft in Autun](https://github.com/user-attachments/assets/1827b088-9aee-4a97-888a-3b94e52e4566)
-![Building Raft - Made with Clipchamp](https://github.com/user-attachments/assets/d6553571-3c4e-4c39-a089-d59299248f94)
 ![Voting - Made with Clipchamp](https://github.com/user-attachments/assets/4693c270-8c1c-452b-98d7-7fd92f601809)
+![Building Raft - Made with Clipchamp](https://github.com/user-attachments/assets/d6553571-3c4e-4c39-a089-d59299248f94)
 
 The Blizzard:
 ![The Blizzard](https://github.com/user-attachments/assets/7fa0ee15-2b48-43df-b375-47a89f2d799b)
