@@ -13,7 +13,7 @@ Our VR experience aims to bring his artwork to life, allowing users to step into
 The biggest challenge for me was trying to get the networking complete. Only the first person who joins detects collisions, so things that change in the environment due to collisions needed to be networked to all the other players to be updated.
 
 ## Successes
-The presentation went smoothly at Art Engine. 
+The presentation went smoothly at Art Engine. The networking code for the Blizzard environment isn't the most optimal or scalable, but I couldn't figure out how to code it in that way with the time that we had, so I jut had to get something functional.
 
 ## Media
 Play though demo: 
